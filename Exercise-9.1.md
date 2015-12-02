@@ -1,6 +1,6 @@
 ## Exercise 9.1 explained
 
-The approach to solving this exercise has been to "translate" literally the formulas in problem 14 to vector/matrices code in C++.
+The approach to solving this exercise has been to literally "translate" the formulas in problem 14 into vector/matrices code in C++ by using the powerful Eigen library.
 
 First of all, we declare the coordinates **p wrt O**, **m wrt B** and **q wrt S** as well as the angles theta & beta. For the coordinates the **Vector2f** class is very useful and we use type double for the angles.
 
